@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Le musée de nous deux</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ÉTAPE 0 : Écran d'accueil -->
+  <div class="step step-0 active" id="step-0">
+    <header class="hero">
+      <div class="hero-content">
+        <h1>Le musée de nous deux</h1>
+        <p>Chaque souvenir est une œuvre, et toi t'es mon plus beau tableau.</p>
+        <div class="hero-buttons">
+          <button class="btn" onclick="goToStep(1)">Commencer la visite</button>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <!-- ÉTAPE 1 : Souvenir 1 (début) -->
+  <div class="step" id="step-1">
+    <main>
+      <section class="section">
+        <h2>Le premier chapitre</h2>
+        <p class="section-intro">
+          Tout a commencé là. Un message, un regard, un moment qui avait l’air normal, mais qui a tout changé.
+        </p>
+        <div class="card vertical">
+          <img src="img/debut.jpg" alt="Notre début">
+          <div class="card-text">
+            <h3>Le début de nous</h3>
+            <p>
+              Le <span class="highlight">JJ/MM/AAAA</span>, on a commencé à se parler.
+              J’étais loin d’imaginer qu’un simple “salut” deviendrait une des plus belles choses de ma vie.
+            </p>
+            <p>
+              Depuis ce jour-là, ton nom dans mes notifs me fait le même effet :
+              un petit sourire automatique, même dans les pires journées.
+            </p>
+          </div>
+        </div>
+        <div class="center next-btn-wrapper">
+          <button class="btn btn-ghost" onclick="goToStep(2)">Souvenir suivant</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ÉTAPE 2 : Souvenir 2 (moment 1) -->
+  <div class="step" id="step-2">
+    <main>
+      <section class="section">
+        <h2>Souvenir 2</h2>
+        <p class="section-intro">
+          Il y a des moments simples qui restent gravés, juste parce qu’on était bien, toi et moi.
+        </p>
+
+        <div class="card vertical">
+          <img src="img/moment1.jpg" alt="Souvenir 1">
+          <div class="card-text">
+            <h3>Un moment juste à nous</h3>
+            <p>
+              Ce jour-là, j’étais juste bien avec toi. Pas besoin de grand-chose,
+              juste ton rire, ta voix et cette impression que le temps s’arrêtait un peu.
+            </p>
+          </div>
+        </div>
+
+        <div class="center next-btn-wrapper">
+          <button class="btn btn-ghost" onclick="goToStep(3)">Souvenir suivant</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ÉTAPE 3 : Souvenir 3 (moment 2) -->
+  <div class="step" id="step-3">
+    <main>
+      <section class="section">
+        <h2>Souvenir 3</h2>
+        <p class="section-intro">
+          Parfois, un seul moment suffit pour se dire : “ok, cette personne-là, je veux la garder longtemps”.
+        </p>
+
+        <div class="card vertical">
+          <img src="img/moment2.jpg" alt="Souvenir 2">
+          <div class="card-text">
+            <h3>Un moment qui reste</h3>
+            <p>
+              Quand je repense à ce moment, je me dis que j’ai vraiment de la chance
+              de t’avoir. C’est le genre de souvenir qui me redonne le sourire
+              rien qu’en y pensant.
+            </p>
+          </div>
+        </div>
+
+        <div class="center next-btn-wrapper">
+          <button class="btn btn-ghost" onclick="goToStep(4)">Souvenir suivant</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ÉTAPE 4 : Souvenir 4 (moment 3) -->
+  <div class="step" id="step-4">
+    <main>
+      <section class="section">
+        <h2>Souvenir 4</h2>
+        <p class="section-intro">
+          Il y a ce moment-là, que je garde au chaud dans ma tête, comme une preuve que toi et moi, c’est spécial.
+        </p>
+
+        <div class="card vertical">
+          <img src="img/moment3.jpg" alt="Souvenir 3">
+          <div class="card-text">
+            <h3>Un de mes préférés</h3>
+            <p>
+              Ce jour-là, je me suis dit très clairement que je ne voulais plus te voir
+              sortir de ma vie. Ce souvenir-là, je le garde précieusement.
+            </p>
+          </div>
+        </div>
+
+        <div class="center next-btn-wrapper">
+          <button class="btn btn-ghost" onclick="goToStep(5)">Voir la suite</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ÉTAPE 5 : Le futur (séparé) -->
+  <div class="step" id="step-5">
+    <main>
+      <section class="section">
+        <h2>Les pages qu’on n’a pas encore écrites</h2>
+        <p class="section-intro">
+          Le plus beau avec toi, c’est que je ne regarde pas juste ce qu’on a vécu,
+          mais tout ce qu’on n’a pas encore fait ensemble.
+        </p>
+
+        <div class="card vertical">
+          <img src="img/futur.jpg" alt="Notre futur">
+          <div class="card-text">
+            <h3>Tout ce que j’ai envie de vivre avec toi</h3>
+            <p>
+              J’ai envie de continuer à créer des souvenirs avec toi, des petits comme des grands :
+              des discussions tard le soir, des fous rires, des moments où on se comprend sans parler.
+            </p>
+            <p>
+              Peu importe où la vie nous mène, tant que tu es là, j’ai l’impression d’être au bon endroit.
+            </p>
+          </div>
+        </div>
+
+        <div class="center next-btn-wrapper">
+          <button class="btn" onclick="goToStep(6)">Aller voir notre album photo</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ÉTAPE 6 : Album + cœurs + message final -->
+  <div class="step" id="step-6">
+    <main>
+      <!-- Album en diaporama -->
+      <section class="section">
+        <h2>Album photo</h2>
+        <p class="section-intro">
+          Ici, c’est notre petit album. 8 photos, 8 morceaux de nous qui défilent comme un film.
+        </p>
+
+        <div class="slider">
+          <div class="slide active">
+            <img src="img/album1.jpg" alt="Album 1">
+          </div>
+          <div class="slide">
+            <img src="img/album2.jpg" alt="Album 2">
+          </div>
+          <div class="slide">
+            <img src="img/album3.jpg" alt="Album 3">
+          </div>
+          <div class="slide">
+            <img src="img/album4.jpg" alt="Album 4">
+          </div>
+          <div class="slide">
+            <img src="img/album5.jpg" alt="Album 5">
+          </div>
+          <div class="slide">
+            <img src="img/album6.jpg" alt="Album 6">
+          </div>
+          <div class="slide">
+            <img src="img/album7.jpg" alt="Album 7">
+          </div>
+          <div class="slide">
+            <img src="img/album8.jpg" alt="Album 8">
+          </div>
+        </div>
+      </section>
+
+      <!-- Bouton Je t'aime -->
+      <section class="section center">
+        <h2>Appuie si tu veux un orage de cœurs</h2>
+        <button class="btn love-btn" onclick="startHearts()">Je t’aime</button>
+      </section>
+
+      <!-- Message final + bouton Revoir -->
+      <section class="section final">
+        <h2>Merci d’être toi</h2>
+        <p>
+          Merci pour chaque message, chaque appel, chaque fou rire, chaque “je t’aime” et même
+          chaque silence où on est juste bien.
+        </p>
+        <p>
+          Ce musée, c’est juste le début. Le reste, j’ai envie de l’écrire avec toi.
+        </p>
+        <div class="center next-btn-wrapper" style="margin-top: 2rem;">
+          <button class="btn btn-ghost" onclick="goToStep(1)">Revoir depuis le début</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Conteneur pour les cœurs animés -->
+  <div id="hearts-container"></div>
+
+  <footer>
+    <p>Créé avec beaucoup trop d’amour par toi ❤️</p>
+  </footer>
+
+  <script>
+    function showStep(step) {
+      const steps = document.querySelectorAll('.step');
+      steps.forEach((s) => s.classList.remove('active'));
+      const target = document.getElementById('step-' + step);
+      if (target) {
+        target.classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function goToStep(step) {
+      showStep(step);
+    }
+
+    function startHearts() {
+      const container = document.getElementById('hearts-container');
+      const heartsCount = 40;
+
+      for (let i = 0; i < heartsCount; i++) {
+        const heart = document.createElement('div');
+        heart.classList.add('heart');
+        heart.textContent = '❤';
+
+        const size = Math.random() * 20 + 15;
+        heart.style.fontSize = size + 'px';
+
+        heart.style.left = Math.random() * 100 + 'vw';
+        heart.style.animationDuration = (Math.random() * 2 + 3) + 's';
+        heart.style.animationDelay = (Math.random() * 1) + 's';
+
+        container.appendChild(heart);
+
+        setTimeout(() => {
+          heart.remove();
+        }, 6000);
+      }
+    }
+
+    // Diaporama album
+    function startSlider() {
+      const slides = document.querySelectorAll('.slider .slide');
+      if (!slides.length) return;
+
+      let index = 0;
+      slides[index].classList.add('active');
+
+      setInterval(() => {
+        slides[index].classList.remove('active');
+        index = (index + 1) % slides.length;
+        slides[index].classList.add('active');
+      }, 3000); // 3 secondes par photo
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      showStep(0);
+      startSlider();
+    });
+  </script>
+</body>
+</html>
